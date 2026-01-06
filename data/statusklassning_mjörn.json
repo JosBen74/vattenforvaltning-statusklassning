@@ -1,0 +1,313 @@
+{
+  "viss_data": {
+    "vattenforekomst": {
+      "eu_cd": "SE658352-163189",
+      "namn": "Mjörn",
+      "kategori": "LW",
+      "typ": "L-SE6",
+      "vattenmyndighet": "Västerhavets vattenmyndighet",
+      "lan": "Västra Götaland",
+      "huvudavrinningsomrade": "Göta älv"
+    },
+    "statusklassning": {
+      "forvaltningscykel": 3,
+      "period": "2021-2027",
+      "ekologisk_status": {
+        "sammanvagd": "God",
+        "kvalitetsfaktorer": {
+          "fysikalisk_kemisk": {
+            "naringsamnen": {
+              "status": "God",
+              "ek": 0.75
+            },
+            "forsurning": {
+              "status": "Hög",
+              "ek": 0.95
+            },
+            "ljusforhallanden": {
+              "status": "God",
+              "ek": 0.68
+            }
+          },
+          "biologisk": {
+            "vaxtplankton": {
+              "status": "God",
+              "ek": 0.7
+            },
+            "makrofyter": {
+              "status": "Hög",
+              "ek": 0.85
+            },
+            "bottenfauna": {
+              "status": "God",
+              "ek": 0.72
+            }
+          },
+          "hydromorfologi": {
+            "status": "Stöder",
+            "kommentar": "Ingen väsentlig påverkan"
+          }
+        }
+      },
+      "kemisk_status": {
+        "sammanvagd": "Uppnår ej god",
+        "prioriterade_amnen": {
+          "kvicksilver": "Överskridande",
+          "bromerad_difenyleter": "Överskridande"
+        },
+        "ubiquitous_amnen": [
+          "Kvicksilver och kvicksilverföreningar",
+          "Polybromerade difenyletrar"
+        ]
+      },
+      "datagrund": {
+        "typ": "Kontrollerande övervakning",
+        "senaste_provtagning": "2023",
+        "antal_provtagningstillfallen": 30
+      }
+    },
+    "mkn": {
+      "ekologisk_status_mal": "God",
+      "kemisk_status_mal": "God",
+      "malar": 2027,
+      "undantag": null,
+      "motivering": "Tidigare eutrofiering, åtgärder vidtagna"
+    }
+  },
+  "mvm_data": {
+    "stationer": [
+      {
+        "station_id": "MVM_12345",
+        "namn": "Mjörn Stora Hult",
+        "eu_cd": "SE658352-163189",
+        "typ": "Sjö - pelagialt",
+        "koordinater": {
+          "E": 362500,
+          "N": 6413000
+        }
+      }
+    ],
+    "vattenkemi": {
+      "period": "2019-2024",
+      "parametrar": {
+        "totalfosfor": {
+          "enhet": "µg/l",
+          "antal_prov": 30,
+          "medel": 12.5,
+          "median": 11.8,
+          "min": 8.2,
+          "max": 18.9,
+          "trend": "stabil",
+          "referensvarde": 10.0,
+          "ek": 0.8
+        },
+        "totalkväve": {
+          "enhet": "µg/l",
+          "antal_prov": 30,
+          "medel": 425,
+          "median": 410,
+          "min": 350,
+          "max": 520,
+          "trend": "minskande",
+          "referensvarde": 400.0,
+          "ek": 0.94
+        },
+        "siktdjup": {
+          "enhet": "m",
+          "antal_prov": 30,
+          "medel": 4.2,
+          "median": 4.5,
+          "min": 2.8,
+          "max": 6.1,
+          "trend": "ökande",
+          "referensvarde": 6.0,
+          "ek": 0.7
+        },
+        "klorofyll_a": {
+          "enhet": "µg/l",
+          "antal_prov": 30,
+          "medel": 5.8,
+          "median": 5.2,
+          "min": 3.1,
+          "max": 9.5,
+          "trend": "stabil",
+          "referensvarde": 4.5,
+          "ek": 0.78
+        },
+        "syrehalt_botten": {
+          "enhet": "mg/l",
+          "antal_prov": 15,
+          "medel": 6.8,
+          "median": 7.1,
+          "min": 4.2,
+          "max": 9.5,
+          "trend": "stabil",
+          "referensvarde": 8.0,
+          "ek": 0.85
+        }
+      }
+    },
+    "biologi": {
+      "makrofyter": {
+        "antal_inventeringar": 3,
+        "senaste_år": 2023,
+        "artrikedom": 18,
+        "tic_index": 1.85,
+        "ek": 0.85,
+        "status": "Hög",
+        "indikatorarter": [
+          {
+            "art": "Stortjärnmossa (Nitella opaca)",
+            "abundans": "Allmän"
+          },
+          {
+            "art": "Kransalger (Chara spp.)",
+            "abundans": "Allmän"
+          },
+          {
+            "art": "Vattenlöbelia (Lobelia dortmanna)",
+            "abundans": "Sparsam"
+          }
+        ]
+      },
+      "vaxtplankton": {
+        "antal_prov": 12,
+        "biovolym_cyanobakterier": 0.3,
+        "biovolym_totalt": 1.2,
+        "ek": 0.7,
+        "status": "God"
+      }
+    }
+  },
+  "klassning_resultat": {
+    "sammanvagd_ekologisk_status": "God",
+    "sammanvagd_ek": 0.7,
+    "begransande_parameter": "siktdjup",
+    "kemisk_status": "Uppnår ej god",
+    "ek_varden": [
+      {
+        "parameter": "siktdjup",
+        "kategori": "Fysikalisk-kemisk",
+        "ek": 0.7,
+        "trend": "ökande"
+      },
+      {
+        "parameter": "Växtplankton",
+        "kategori": "Biologisk",
+        "ek": 0.7,
+        "trend": "stabil"
+      },
+      {
+        "parameter": "klorofyll_a",
+        "kategori": "Fysikalisk-kemisk",
+        "ek": 0.78,
+        "trend": "stabil"
+      },
+      {
+        "parameter": "totalfosfor",
+        "kategori": "Fysikalisk-kemisk",
+        "ek": 0.8,
+        "trend": "stabil"
+      },
+      {
+        "parameter": "syrehalt_botten",
+        "kategori": "Fysikalisk-kemisk",
+        "ek": 0.85,
+        "trend": "stabil"
+      },
+      {
+        "parameter": "Makrofyter",
+        "kategori": "Biologisk",
+        "ek": 0.85,
+        "trend": "stabil"
+      },
+      {
+        "parameter": "totalkväve",
+        "kategori": "Fysikalisk-kemisk",
+        "ek": 0.94,
+        "trend": "minskande"
+      }
+    ],
+    "trender": {
+      "positiva": [
+        {
+          "parameter": "siktdjup",
+          "kategori": "Fysikalisk-kemisk",
+          "ek": 0.7,
+          "trend": "ökande"
+        }
+      ],
+      "negativa": [
+        {
+          "parameter": "totalkväve",
+          "kategori": "Fysikalisk-kemisk",
+          "ek": 0.94,
+          "trend": "minskande"
+        }
+      ],
+      "stabila": [
+        {
+          "parameter": "totalfosfor",
+          "kategori": "Fysikalisk-kemisk",
+          "ek": 0.8,
+          "trend": "stabil"
+        },
+        {
+          "parameter": "klorofyll_a",
+          "kategori": "Fysikalisk-kemisk",
+          "ek": 0.78,
+          "trend": "stabil"
+        },
+        {
+          "parameter": "syrehalt_botten",
+          "kategori": "Fysikalisk-kemisk",
+          "ek": 0.85,
+          "trend": "stabil"
+        },
+        {
+          "parameter": "Makrofyter",
+          "kategori": "Biologisk",
+          "ek": 0.85,
+          "trend": "stabil"
+        },
+        {
+          "parameter": "Växtplankton",
+          "kategori": "Biologisk",
+          "ek": 0.7,
+          "trend": "stabil"
+        }
+      ]
+    }
+  },
+  "beslutunderlag": {
+    "vattenforekomst": "Mjörn",
+    "eu_cd": "SE658352-163189",
+    "datum": "2025-12-18T12:14:35.136376",
+    "sammanfattning": {
+      "ekologisk_status": "God",
+      "kemisk_status": "Uppnår ej god",
+      "uppnar_mkn": false,
+      "riskbedömning": "Risk att ej uppnå MKN"
+    },
+    "atgardsrekommendationer": [
+      {
+        "typ": "Förorenande ämnen",
+        "beskrivning": "Kvicksilver och bromerade difenyletrar (ubiquitära ämnen)",
+        "prioritet": "Medel",
+        "kommentar": "Kräver nationella/internationella åtgärder"
+      },
+      {
+        "typ": "Trendövervakning",
+        "beskrivning": "Förstärkt övervakning av totalkväve (negativ trend)",
+        "prioritet": "Medel"
+      }
+    ],
+    "uppfoljning": {
+      "nasta_overvakning": 2025,
+      "frekvens": "Årlig kontrollerande övervakning",
+      "fokusparametrar": [
+        "totalkväve"
+      ]
+    }
+  }
+}
