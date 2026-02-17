@@ -1,0 +1,247 @@
+{
+  "vattenforekomst": {
+    "eu_cd": "SE641190-129229",
+    "ms_cd": "WA75019230",
+    "namn": "Säveån - mellan Aspen och Sävelången",
+    "kategori": "ReportUnit",
+    "rbd": "SE5",
+    "langd_km": 9.795775239789338,
+    "yta_km2": null
+  },
+  "viss_klassning": {
+    "ekologisk_status": "Måttlig",
+    "kemisk_status": "Uppnår ej god",
+    "kemisk_exkl_hg": "God"
+  },
+  "kvalitetsfaktorer": [
+    {
+      "parameter_id": "BEN_INV",
+      "namn": "Bottenfauna",
+      "status": "Ej klassad",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Biologisk"
+    },
+    {
+      "parameter_id": "FISH",
+      "namn": "Fisk ",
+      "status": "Måttlig",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Biologisk"
+    },
+    {
+      "parameter_id": "HYDRO_REG_RW",
+      "namn": "Hydrologisk regim vattendrag",
+      "status": "Måttlig",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Hydromorfologisk"
+    },
+    {
+      "parameter_id": "RIV_CONT",
+      "namn": "Kontinuitet",
+      "status": "Dålig",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Hydromorfologisk"
+    },
+    {
+      "parameter_id": "GEN_COND",
+      "namn": "Allmänna förhållanden Fys-kem",
+      "status": "God",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Fysikalisk-kemisk"
+    },
+    {
+      "parameter_id": "NUTRIENTS",
+      "namn": "Näringsämnen",
+      "status": "God",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Fysikalisk-kemisk"
+    },
+    {
+      "parameter_id": "ACIDIFICATION",
+      "namn": "Försurning",
+      "status": "God",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Fysikalisk-kemisk"
+    },
+    {
+      "parameter_id": "BEN_INV_ASPT",
+      "namn": "ASPT",
+      "status": "Ej klassad",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Biologisk"
+    },
+    {
+      "parameter_id": "BEN_INV_DJ",
+      "namn": "DJ-index",
+      "status": "Ej klassad",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Biologisk"
+    },
+    {
+      "parameter_id": "RIV_CONT_BARR_PR",
+      "namn": "Förekomst av artificiella vandringshinder",
+      "status": "Måttlig",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Hydromorfologisk"
+    },
+    {
+      "parameter_id": "RIV_CONT_BARR_EF",
+      "namn": "Barriäreffekt",
+      "status": "Otillfredsställande",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Hydromorfologisk"
+    },
+    {
+      "parameter_id": "RIV_CONT_FRAG",
+      "namn": "Fragmenteringsgrad",
+      "status": "Dålig",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Hydromorfologisk"
+    },
+    {
+      "parameter_id": "BEN_INV_MISA",
+      "namn": "MISA",
+      "status": "Ej klassad",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Biologisk"
+    },
+    {
+      "parameter_id": "SWNaturalCode",
+      "namn": "- Tillkomst/härkomst",
+      "status": "Naturlig",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Övrigt"
+    },
+    {
+      "parameter_id": "HYDRO_MORPH",
+      "namn": "Hydromorfologi cykel 1 2004-2015",
+      "status": "Måttlig",
+      "ek": null,
+      "konfidens": "",
+      "kategori": "Hydromorfologisk"
+    }
+  ],
+  "miljodata": {
+    "kalla": "VISS kvalitetsfaktorer",
+    "parametrar": {},
+    "biologi": {
+      "rw_faktorer": [
+        {
+          "parameter_id": "BEN_INV",
+          "namn": "Bottenfauna",
+          "status": "Ej klassad",
+          "ek": null,
+          "konfidens": "",
+          "kategori": "Biologisk"
+        },
+        {
+          "parameter_id": "FISH",
+          "namn": "Fisk ",
+          "status": "Måttlig",
+          "ek": null,
+          "konfidens": "",
+          "kategori": "Biologisk"
+        }
+      ],
+      "fyskem_faktorer": [
+        {
+          "parameter_id": "GEN_COND",
+          "namn": "Allmänna förhållanden Fys-kem",
+          "status": "God",
+          "ek": null,
+          "konfidens": "",
+          "kategori": "Fysikalisk-kemisk"
+        },
+        {
+          "parameter_id": "NUTRIENTS",
+          "namn": "Näringsämnen",
+          "status": "God",
+          "ek": null,
+          "konfidens": "",
+          "kategori": "Fysikalisk-kemisk"
+        },
+        {
+          "parameter_id": "ACIDIFICATION",
+          "namn": "Försurning",
+          "status": "God",
+          "ek": null,
+          "konfidens": "",
+          "kategori": "Fysikalisk-kemisk"
+        }
+      ]
+    },
+    "kommentar": "SLU MVM-integration planerad för nästa version"
+  },
+  "analys": {
+    "sammanvagd_ekologisk_status": "Måttlig",
+    "kemisk_status": "Uppnår ej god",
+    "begransande_parameter": "N/A (inga EK-värden)",
+    "ek_varden": [],
+    "kalla": "VISS (inga egna EK-beräkningar)"
+  },
+  "beslutunderlag": {
+    "vattenforekomst": {
+      "eu_cd": "SE641190-129229",
+      "ms_cd": "WA75019230",
+      "namn": "Säveån - mellan Aspen och Sävelången",
+      "kategori": "ReportUnit",
+      "rbd": "SE5",
+      "langd_km": 9.795775239789338,
+      "yta_km2": null
+    },
+    "datum": "2026-02-17T09:50:00.854307",
+    "sammanfattning": {
+      "ekologisk_status": "Måttlig",
+      "kemisk_status": "Uppnår ej god",
+      "uppnar_mkn": false,
+      "risk": "Hög",
+      "malar": 2027,
+      "ar_kvar": 1
+    },
+    "analys": {
+      "sammanvagd_ekologisk_status": "Måttlig",
+      "kemisk_status": "Uppnår ej god",
+      "begransande_parameter": "N/A (inga EK-värden)",
+      "ek_varden": [],
+      "kalla": "VISS (inga egna EK-beräkningar)"
+    },
+    "mkn": {
+      "ekologisk_mal": "God",
+      "kemisk_mal": "God",
+      "malar": 2027,
+      "undantag": []
+    },
+    "atgardsrekommendationer": [
+      {
+        "typ": "Ekologisk förbättring",
+        "beskrivning": "Begränsande faktor: N/A (inga EK-värden). Åtgärder behövs.",
+        "prioritet": "Hög"
+      },
+      {
+        "typ": "Kemisk förbättring",
+        "beskrivning": "Kemisk status uppnår ej god. Ofta ubiquitära ämnen (Hg, PBDE).",
+        "prioritet": "Medel",
+        "kommentar": "Kräver ofta nationella/internationella åtgärder"
+      }
+    ],
+    "viss_atgarder_antal": 0,
+    "uppfoljning": {
+      "nasta_overvakning": 2027,
+      "fokusparametrar": []
+    }
+  }
+}
